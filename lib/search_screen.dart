@@ -60,7 +60,6 @@ class _SearchScreenState extends State<SearchScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // 1. مربع البحث مع سهم الرجوع وزر المسح
               SearchScreenTopBar(
                 controller: _searchController,
                 onClear: () {
@@ -71,11 +70,9 @@ class _SearchScreenState extends State<SearchScreen> {
               ),
               const SizedBox(height: 20),
 
-              // 2. Results + 45 Job founded + زر الفلتر
               SearchResultsHeader(resultsCount: 45, onFilterTap: () {}),
               const SizedBox(height: 25),
 
-              // 3. شرائح الفلاتر (Fulltime, London, Remote Working, Hourly)
               if (_activeFilters.isNotEmpty) ...[
                 SearchFilterChipsSection(
                   filters: _activeFilters,
@@ -91,7 +88,6 @@ class _SearchScreenState extends State<SearchScreen> {
                 const SizedBox(height: 30),
               ],
 
-              // 4. قائمة نتائج الوظائف (الضغط على Senior Software Engineer يفتح التفاصيل)
               GestureDetector(
                 onTap: () => _openJobDetails(
                   company: 'Darkseer Studios',

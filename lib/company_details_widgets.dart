@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:software/home_widget.dart';
 
-// 1. الهيدر العلوي (صورة المباني + overlay 375x247 + btnBack 48x48 + Company Details + companyLogo 88x88)
 class CompanyDetailsHeader extends StatelessWidget {
   final Color logoBgColor;
   final VoidCallback onBack;
@@ -17,20 +16,18 @@ class CompanyDetailsHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      height: 284, // 247px للخلفية + 37px بروز الشعار لأسفل (196 + 88 = 284)
+      height: 284,
       child: Stack(
         clipBehavior: Clip.none,
         children: [
-          // خلفية الصورة والتراكب (375x247)
           Container(
             width: double.infinity,
             height: 247,
             decoration: BoxDecoration(
               color: const Color(0xFF2B2D42),
               image: DecorationImage(
-                // ضعي مسار الصورة هنا بدلاً من الكومنت، مثال: 'assets/images/company_bg.png'
                 image: AssetImage(
-                  coverAssetPath ?? /* ضعي مسار الصورة هنا */
+                  coverAssetPath ?? 
                       'assets/backgroundHeader.png',
                 ),
                 fit: BoxFit.cover,
@@ -50,7 +47,6 @@ class CompanyDetailsHeader extends StatelessWidget {
             ),
           ),
 
-          // شريط العنوان (btnBack 48x48 + Company Details 177x30)
           Positioned(
             top: 24,
             left: 28,
@@ -77,7 +73,7 @@ class CompanyDetailsHeader extends StatelessWidget {
                         ),
                       ),
                     ),
-                    const SizedBox(width: 20), // Left: 96 - (28 + 48) = 20px
+                    const SizedBox(width: 20),
                     const SizedBox(
                       width: 177,
                       height: 30,
@@ -102,7 +98,6 @@ class CompanyDetailsHeader extends StatelessWidget {
             ),
           ),
 
-          // شعار الشركة (companyLogo 88x88 عند Top: 196, Left: 27)
           Positioned(
             top: 196,
             left: 27,
@@ -133,7 +128,6 @@ class CompanyDetailsHeader extends StatelessWidget {
   }
 }
 
-// 2. اسم الشركة والموقع والتقييم (Highspeed Studios. + Medan, Indonesia + 4.5)
 class CompanyTitleRatingSection extends StatelessWidget {
   final String companyName;
   final String location;
@@ -201,7 +195,6 @@ class CompanyTitleRatingSection extends StatelessWidget {
   }
 }
 
-// 3. قسم بيانات التواصل (contact 269x208: Telephone, Email, Website)
 class CompanyContactSection extends StatelessWidget {
   final String telephone;
   final String email;
@@ -296,7 +289,6 @@ class CompanyContactSection extends StatelessWidget {
   }
 }
 
-// 4. قسم نبذة عن الشركة (About Company 150x27 + description 320x201)
 class CompanyAboutSection extends StatelessWidget {
   final String description;
 
@@ -343,7 +335,6 @@ class CompanyAboutSection extends StatelessWidget {
   }
 }
 
-// 5. زر الوظائف المتاحة السفلي (318x64, Radius 50, #40189D)
 class CompanyAvailableJobsButton extends StatelessWidget {
   final int jobsCount;
   final VoidCallback onTap;

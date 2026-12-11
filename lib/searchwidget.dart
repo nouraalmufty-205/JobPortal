@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:software/home_widget.dart';
 
-// 1. شريط البحث العلوي مع سهم الرجوع وزر المسح (ic_clear)
 class SearchScreenTopBar extends StatelessWidget {
   final TextEditingController controller;
   final VoidCallback onClear;
@@ -89,7 +88,6 @@ class SearchScreenTopBar extends StatelessWidget {
   }
 }
 
-// 2. عنوان النتائج وعدد الوظائف مع زر الفلتر (btnFilter)
 class SearchResultsHeader extends StatelessWidget {
   final int resultsCount;
   final VoidCallback onFilterTap;
@@ -157,7 +155,6 @@ class SearchResultsHeader extends StatelessWidget {
   }
 }
 
-// 3. شرائح الفلاتر النشطة (Fulltime, London, Remote Working, Hourly)
 class SearchFilterChipsSection extends StatelessWidget {
   final List<String> filters;
   final ValueChanged<String> onRemoveFilter;
@@ -223,7 +220,6 @@ class SearchFilterChipsSection extends StatelessWidget {
   }
 }
 
-// 4. بطاقة الوظيفة في نتائج البحث (375x154, companyLogo 55x55)
 class SearchJobResultCard extends StatelessWidget {
   final String company;
   final String title;
@@ -253,7 +249,6 @@ class SearchJobResultCard extends StatelessWidget {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // شعار الشركة (55x55)
           Container(
             width: 55,
             height: 55,
@@ -264,7 +259,6 @@ class SearchJobResultCard extends StatelessWidget {
             child: const Icon(Icons.album, color: Colors.white, size: 30),
           ),
           const SizedBox(width: 18),
-          // تفاصيل الوظيفة
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,

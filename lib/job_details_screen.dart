@@ -54,7 +54,6 @@ class _JobDetailsScreenState extends State<JobDetailsScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    // 1. شريط العنوان وزر الرجوع
                     JobDetailsTopBar(
                       isBookmarked: _isBookmarked,
                       onBack: () => Navigator.pop(context),
@@ -66,7 +65,6 @@ class _JobDetailsScreenState extends State<JobDetailsScreen> {
                     ),
                     const SizedBox(height: 28),
 
-                    // 2. اسم الشركة وعنوان الوظيفة والشعار (الضغط يفتح CompanyDetailsScreen)
                     JobDetailsHeaderInfo(
                       company: widget.company,
                       title: widget.title,
@@ -75,7 +73,6 @@ class _JobDetailsScreenState extends State<JobDetailsScreen> {
                     ),
                     const SizedBox(height: 30),
 
-                    // 3. شارات نوع الدوام والعمل
                     JobDetailsSubInfoChips(
                       tags: const [
                         'Fulltime',
@@ -86,7 +83,6 @@ class _JobDetailsScreenState extends State<JobDetailsScreen> {
                     ),
                     const SizedBox(height: 30),
 
-                    // 4. الراتب والموقع
                     JobDetailsSalaryLocationSection(
                       salary: widget.salary,
                       location: widget.location,
@@ -94,7 +90,6 @@ class _JobDetailsScreenState extends State<JobDetailsScreen> {
                     ),
                     const SizedBox(height: 28),
 
-                    // 5. وصف الوظيفة والنقاط
                     const JobDetailsDescriptionSection(
                       summary:
                           'Build scalable software solutions, collaborate with cross-functional teams, and maintain clean, reliable code across modern production systems.',
@@ -112,7 +107,6 @@ class _JobDetailsScreenState extends State<JobDetailsScreen> {
               ),
             ),
 
-            // 6. الزر السفلي الأيسر (يفتح CompanyDetailsScreen) + زر APPLY JOB (يفتح ApplyFormScreen)
             JobDetailsBottomActionBar(
               isBookmarked: _isBookmarked,
               onBookmarkTap: _openCompanyDetails,

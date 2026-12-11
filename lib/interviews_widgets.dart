@@ -21,7 +21,6 @@ class InterviewItemModel {
   });
 }
 
-// 1. الهيدر العلوي (Good Morning + My Interviews + You have 1 new invitation)
 class InterviewsTopHeader extends StatelessWidget {
   final int invitationsCount;
 
@@ -80,7 +79,6 @@ class InterviewsTopHeader extends StatelessWidget {
   }
 }
 
-// 2. أزرار التبديل بين Upcoming و Past (مرنة داخل Row بدون overflow)
 class InterviewsFilterTabs extends StatelessWidget {
   final bool isUpcomingSelected;
   final ValueChanged<bool> onTabChanged;
@@ -166,7 +164,6 @@ class InterviewsFilterTabs extends StatelessWidget {
   }
 }
 
-// 3. بطاقة المقابلة (Padding 16، Radius 16، زر VIEW DETAILS بعرض كامل متناسق)
 class InterviewScheduleCard extends StatelessWidget {
   final InterviewItemModel item;
   final VoidCallback onViewDetails;
@@ -375,7 +372,6 @@ class InterviewScheduleCard extends StatelessWidget {
   }
 }
 
-// 4. شريط التنقل السفلي الخاص بالانترفيو (Home / Interview / Account)
 class InterviewsBottomNavBar extends StatelessWidget {
   final int currentIndex;
   final int badgeCount;

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:software/home_widget.dart';
 
-// 1. الهيدر العلوي (pageBackground #21085B + بيانات الوظيفة + شعار الشركة)
 class ApplyFormHeaderSection extends StatelessWidget {
   final String company;
   final String title;
@@ -25,7 +24,6 @@ class ApplyFormHeaderSection extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          // title (314x88)
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -56,7 +54,6 @@ class ApplyFormHeaderSection extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 12),
-          // شعار الشركة
           Container(
             width: 88,
             height: 88,
@@ -72,7 +69,6 @@ class ApplyFormHeaderSection extends StatelessWidget {
   }
 }
 
-// 2. شريط العنوان وزر الرجوع (btnBack 48x48 + Apply Form)
 class ApplyFormTopBar extends StatelessWidget {
   final VoidCallback onBack;
 
@@ -84,7 +80,6 @@ class ApplyFormTopBar extends StatelessWidget {
       padding: const EdgeInsets.only(top: 18, left: 29, right: 28),
       child: Row(
         children: [
-          // btnBack (48x48)
           InkWell(
             onTap: onBack,
             borderRadius: BorderRadius.circular(14),
@@ -120,7 +115,6 @@ class ApplyFormTopBar extends StatelessWidget {
   }
 }
 
-// 3. بانر رفع السيرة الذاتية (resumeBanner 319x69, border 2px #BBBBBB, icon 15x18 #40189D)
 class ApplyFormResumeBanner extends StatelessWidget {
   final String? fileName;
   final VoidCallback onTap;
@@ -222,7 +216,6 @@ class _DashedBorderPainter extends CustomPainter {
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
 
-// 4. حقل إدخال نصي (input / inputActive: 319x64, Radius 50)
 class ApplyFormInputField extends StatelessWidget {
   final TextEditingController controller;
   final String hintText;
@@ -288,7 +281,6 @@ class ApplyFormInputField extends StatelessWidget {
   }
 }
 
-// 5. زر التقديم السفلي (318x64, Radius 50, #40189D)
 class ApplyFormSubmitButton extends StatelessWidget {
   final VoidCallback onPressed;
 

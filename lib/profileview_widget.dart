@@ -61,7 +61,6 @@ class _ProfileViewWidgetState extends State<ProfileViewWidget> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            // Header + Avatar
             SizedBox(
               height: headerHeight + (avatarSize / 2),
               child: Stack(
@@ -156,7 +155,6 @@ class _ProfileViewWidgetState extends State<ProfileViewWidget> {
             ),
             const SizedBox(height: 10),
 
-            // Name, Role, Bio
             const Text(
               'Henry Kanwil',
               textAlign: TextAlign.center,
@@ -193,7 +191,6 @@ class _ProfileViewWidgetState extends State<ProfileViewWidget> {
             ),
             const SizedBox(height: 18),
 
-            // Contact Buttons Row
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -226,7 +223,6 @@ class _ProfileViewWidgetState extends State<ProfileViewWidget> {
             ),
             const SizedBox(height: 20),
 
-            // Resume Card
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 28),
               child: Material(
@@ -282,7 +278,6 @@ class _ProfileViewWidgetState extends State<ProfileViewWidget> {
             ),
             const SizedBox(height: 24),
 
-            // Skills Section
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 28),
               child: Column(

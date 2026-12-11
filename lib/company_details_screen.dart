@@ -26,16 +26,14 @@ class CompanyDetailsScreen extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    // 1. الهيدر العلوي (اتركي coverAssetPath فارغاً أو ضعي مسار صورتك لاحقاً)
                     CompanyDetailsHeader(
                       logoBgColor: logoBgColor,
                       coverAssetPath:
-                          null, // مثال: 'assets/images/company_bg.png'
+                          null,
                       onBack: () => Navigator.pop(context),
                     ),
                     const SizedBox(height: 22),
 
-                    // 2. اسم الشركة والموقع والتقييم
                     CompanyTitleRatingSection(
                       companyName: companyName,
                       location: location,
@@ -43,7 +41,6 @@ class CompanyDetailsScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 36),
 
-                    // 3. بيانات التواصل (Telephone, Email, Website)
                     const CompanyContactSection(
                       telephone: '+51 632 445 556',
                       email: 'highspeedst@mail.com',
@@ -51,7 +48,6 @@ class CompanyDetailsScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 40),
 
-                    // 4. نبذة عن الشركة
                     const CompanyAboutSection(
                       description:
                           'Highspeed Studios is a forward-thinking technology and software engineering studio dedicated to building scalable digital products, intuitive mobile experiences, and modern cloud solutions for global partners.',
@@ -62,7 +58,6 @@ class CompanyDetailsScreen extends StatelessWidget {
               ),
             ),
 
-            // 5. زر الوظائف المتاحة السفلي (21 Available Jobs)
             CompanyAvailableJobsButton(
               jobsCount: 21,
               onTap: () => Navigator.pop(context),

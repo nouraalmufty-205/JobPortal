@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:software/home_widget.dart';
 
-// 1. الشريط العلوي (btnBack 48x48 + Details + أيقونة الحفظ)
 class JobDetailsTopBar extends StatelessWidget {
   final bool isBookmarked;
   final VoidCallback onBack;
@@ -23,7 +22,6 @@ class JobDetailsTopBar extends StatelessWidget {
         children: [
           Row(
             children: [
-              // btnBack (48x48)
               InkWell(
                 onTap: onBack,
                 borderRadius: BorderRadius.circular(14),
@@ -81,7 +79,6 @@ class JobDetailsTopBar extends StatelessWidget {
   }
 }
 
-// 2. بيانات الوظيفة (title 314x88) وشعار الشركة (companyLogo 88x88)
 class JobDetailsHeaderInfo extends StatelessWidget {
   final String company;
   final String title;
@@ -143,7 +140,6 @@ class JobDetailsHeaderInfo extends StatelessWidget {
               ),
             ),
             const SizedBox(width: 12),
-            // companyLogo (88x88)
             GestureDetector(
               onTap: onCompanyTap,
               child: Container(
@@ -167,7 +163,6 @@ class JobDetailsHeaderInfo extends StatelessWidget {
   }
 }
 
-// 3. شارات المعلومات الفرعية (subInfo: Fulltime, Remote Working, Hourly)
 class JobDetailsSubInfoChips extends StatelessWidget {
   final List<String> tags;
   final ValueChanged<String>? onTagTap;
@@ -224,7 +219,6 @@ class JobDetailsSubInfoChips extends StatelessWidget {
   }
 }
 
-// 4. قسم الراتب والموقع (salary&loc 319x178)
 class JobDetailsSalaryLocationSection extends StatelessWidget {
   final String salary;
   final String location;
@@ -248,7 +242,6 @@ class JobDetailsSalaryLocationSection extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            // Salary (266x61)
             Row(
               children: [
                 Container(
@@ -292,7 +285,6 @@ class JobDetailsSalaryLocationSection extends StatelessWidget {
                 ),
               ],
             ),
-            // Location (bag 31x31 inside background 61x61, Radius 35)
             InkWell(
               onTap: onLocationTap,
               borderRadius: BorderRadius.circular(35),
@@ -353,7 +345,6 @@ class JobDetailsSalaryLocationSection extends StatelessWidget {
   }
 }
 
-// 5. قسم وصف الوظيفة (description 319x256)
 class JobDetailsDescriptionSection extends StatelessWidget {
   final String summary;
   final List<String> bulletPoints;
@@ -427,7 +418,6 @@ class JobDetailsDescriptionSection extends StatelessWidget {
   }
 }
 
-// 6. شريط الإجراء السفلي (Bookmark/History 80x64 + btnApply 226x64, Radius 50)
 class JobDetailsBottomActionBar extends StatelessWidget {
   final bool isBookmarked;
   final VoidCallback onBookmarkTap;
@@ -447,7 +437,6 @@ class JobDetailsBottomActionBar extends StatelessWidget {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          // الزر الأيسر السفلي (80x64, #EAEAEA, Radius 50)
           InkWell(
             onTap: onBookmarkTap,
             borderRadius: BorderRadius.circular(50),
@@ -466,7 +455,6 @@ class JobDetailsBottomActionBar extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 12),
-          // زر التقديم btnApply (226x64, #40189D, Radius 50)
           Expanded(
             child: SizedBox(
               width: 226,

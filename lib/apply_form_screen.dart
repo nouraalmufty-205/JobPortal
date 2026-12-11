@@ -46,14 +46,12 @@ class _ApplyFormScreenState extends State<ApplyFormScreen> {
           physics: const BouncingScrollPhysics(),
           child: Column(
             children: [
-              // 1. الهيدر العلوي الداكن
               ApplyFormHeaderSection(
                 company: widget.company,
                 title: widget.title,
                 logoBgColor: widget.logoBgColor,
               ),
 
-              // 2. حاوية المحتوى السفلية (CONTENT)
               Container(
                 width: double.infinity,
                 constraints: const BoxConstraints(minHeight: 599),
@@ -67,11 +65,9 @@ class _ApplyFormScreenState extends State<ApplyFormScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    // شريط العنوان وزر الرجوع
                     ApplyFormTopBar(onBack: () => Navigator.pop(context)),
                     const SizedBox(height: 36),
 
-                    // رفع السيرة الذاتية
                     ApplyFormResumeBanner(
                       fileName: _uploadedResumeName,
                       onTap: () {
@@ -82,14 +78,12 @@ class _ApplyFormScreenState extends State<ApplyFormScreen> {
                     ),
                     const SizedBox(height: 19),
 
-                    // حقل الاسم
                     ApplyFormInputField(
                       controller: _nameController,
                       hintText: 'Full name',
                     ),
                     const SizedBox(height: 18),
 
-                    // حقل البريد الإلكتروني (inputActive)
                     ApplyFormInputField(
                       controller: _emailController,
                       hintText: 'Email address',
@@ -98,7 +92,6 @@ class _ApplyFormScreenState extends State<ApplyFormScreen> {
                     ),
                     const SizedBox(height: 18),
 
-                    // حقل رقم الهاتف
                     ApplyFormInputField(
                       controller: _phoneController,
                       hintText: 'Phone number',
@@ -106,7 +99,6 @@ class _ApplyFormScreenState extends State<ApplyFormScreen> {
                     ),
                     const SizedBox(height: 31),
 
-                    // زر التقديم السفلي
                     ApplyFormSubmitButton(
                       onPressed: () {
                         ScaffoldMessenger.of(context).showSnackBar(
