@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Activity - Apply for Job" id="act3">
+    <mxGraphModel dx="1400" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="s0" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="385" y="20" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="m1" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="75" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="n1" value="Enter Login Credentials" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="145" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1" value="Valid?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="225" width="120" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="n2" value="Display Error Message" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="235" width="180" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="note1" value="Note: account must be verified via email before the first login" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="50" y="220" width="200" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="noteE" style="html=1;endArrow=none;dashed=1;" edge="1" parent="1" source="note1" target="d1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="n3" value="Search &amp; Filter Jobs" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="335" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n4" value="Select Job &amp; View Details" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="405" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n5" value="Fill Application (Upload CV if needed)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="475" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n6" value="Save Application" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="545" width="180" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="270" y="625" width="260" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="n7" value="Notify Employer" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="665" width="150" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n8" value="Send Confirmation to Job Seeker" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="665" width="170" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="j1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="270" y="745" width="260" height="8" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="n9" value="Employer Reviews Application" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="785" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2" value="Accepted?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="865" width="120" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="n10" value="Schedule Interview" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="875" width="170" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n11" value="Reject Application" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="875" width="170" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="m2" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="985" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="n12" value="Update Application Status" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="1055" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="n13" value="Notify Job Seeker" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="1135" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="e0" value="" style="shape=endState;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="385" y="1215" width="30" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ed1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="s0" target="m1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed2" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="m1" target="n1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="n1" target="d1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed4" value="False" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="d1" target="n2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed5" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=0.5;exitY=0;entryX=1;entryY=0.5;" edge="1" parent="1" source="n2" target="m1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed6" value="True" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="d1" target="n3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed7" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="n3" target="n4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed8" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="n4" target="n5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed9" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="n5" target="n6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed10" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="n6" target="f1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed11" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=0.2;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="f1" target="n7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed12" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=0.9;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="f1" target="n8"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed13" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=0.5;exitY=1;entryX=0.2;entryY=0;" edge="1" parent="1" source="n7" target="j1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed14" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=0.5;exitY=1;entryX=0.9;entryY=0;" edge="1" parent="1" source="n8" target="j1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed15" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="j1" target="n9"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed16" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="n9" target="d2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed17" value="True" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="d2" target="n10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed18" value="False" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="d2" target="n11"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed19" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="n10" target="m2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed20" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" edge="1" parent="1" source="n11" target="m2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed21" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="m2" target="n12"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed22" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="n12" target="n13"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ed23" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="n13" target="e0"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
